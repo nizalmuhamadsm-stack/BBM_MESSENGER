@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775073816884",
+    "project_id": "bbm-messenger-app",
+    "storage_bucket": "bbm-messenger-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775073816884:android:573b6d43298ff4acb90561",
+        "android_client_info": {
+          "package_name": "com.nizaru.bbm_messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB05wIp2NsXhOdQm3rbHlnC0HMs9Wn-7g0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
